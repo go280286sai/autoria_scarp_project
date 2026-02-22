@@ -1,0 +1,115 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>AutoRia manager</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+
+</head>
+<body>
+<header>
+    <h1 id="main">AutoMarket</h1>
+    <nav>
+        <a href="#menu_group_switch">Switch</a>
+        <a href="#menu_group_types">Types</a>
+        <a href="#group_years">Years</a>
+        <a href="#group_names">Names</a>
+        <a href="#myInput">Year</a>
+        <a href="#menu_group_name">Name</a>
+        <a href="#menu_group_city">City</a>
+    </nav>
+</header>
+<div class="select_file">
+    <form action="/" method="post" enctype="multipart/form-data">
+        {{ form.as_div }}
+        {% csrf_token %}
+        <input class="btn btn-danger mt-2 select_file" type="submit" value="Download">
+    </form>
+</div>
+<section class="hero">
+    <h2>Продажа новых и подержанных автомобилей</h2>
+    <p>Лучшие цены. Проверенные авто. Гарантия качества.</p>
+</section>
+<section id="cars" class="cars">
+    <p id="menu_group_switch" class="title">Get group switch list</p>
+    <div id="group_switch" class="table_style">
+    </div>
+
+    <p id="menu_group_types" class="title">Get group types list</p>
+    <div id="group_types" class="table_style">
+    </div>
+
+    <p id="menu_group_years" class="title">Get group years list</p>
+    <div id="group_years" class="table_style">
+    </div>
+
+    <p id="menu_group_names" class="title">Get group names list</p>
+    <div id="group_names" class="table_style">
+    </div>
+
+    <p id="menu_group_year" class="title">Get group year list</p>
+    <div class="table_style">
+        <label for="myInput">
+            <input id="myInput" type="text" placeholder="Введите год выпуска" class="form-control">
+        </label>
+        <input type="button" value="Send" class="btn btn-success" id="myButton">
+    </div>
+
+    <div id="group_year" class="table_style">
+    </div>
+
+
+    <p id="menu_group_name" class="title">Get group name list</p>
+    <div class="table_style">
+        <label for="myInputName">
+            <input id="myInputName" type="text" placeholder="Введите марку автомобиля" class="form-control">
+        </label>
+        <input type="button" value="Send" class="btn btn-success" id="myButtonName">
+    </div>
+
+    <div id="group_name" class="table_style">
+    </div>
+
+    <p id="menu_group_city" class="title">Get group name in the city list</p>
+    <div class="table_style">
+        <label for="myInputCity">
+            <input id="myInputCity" type="text" placeholder="Введите город" class="form-control">
+        </label>
+        <label for="myInputNameCity">
+            <input id="myInputNameCity" type="text" placeholder="Введите марку автомобиля" class="form-control">
+        </label>
+        <input type="button" value="Send" class="btn btn-success" id="myButtonCity">
+    </div>
+
+    <div id="group_city" class="table_style">
+    </div>
+
+    <div class="to_top">
+        <a href="#main">На вверх</a>
+    </div>
+</section>
+<section id="contact" class="contact">
+    <h2>Contacts</h2>
+    <p>
+        <a href="https://t.me/Cod3W1ld01" class="telegram-button" target="_blank">
+            <img src="{% static 'img/telegram.png' %}" alt="Telegram"/>
+            Send message to Telegram
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 <a href="mailto:Cod3W1ld01@proton.me"> Cod3W1ld01@proton.me </a></p>
+</footer>
+
+</body>
+<script src="{% static 'js/switches.js' %}"></script>
+<script src="{% static 'js/types.js' %}"></script>
+<script src="{% static 'js/years.js' %}"></script>
+<script src="{% static 'js/year.js' %}"></script>
+<script src="{% static 'js/names.js' %}"></script>
+<script src="{% static 'js/name.js' %}"></script>
+<script src="{% static 'js/city.js' %}"></script>
+</html>

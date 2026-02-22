@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    background: url("https://via.placeholder.com/1200x400") center/cover no-repeat;
+    color: black;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    background: #ff4d00;
+    color: white;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #e64500;
+}
+
+/* Cars */
+.cars {
+    padding: 50px 20px;
+    background: white;
+}
+
+.cars h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.car-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.car-card {
+    background: #f9f9f9;
+    width: 300px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.car-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.car-card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #111;
+    color: white;
+    cursor: pointer;
+}
+
+.car-card button:hover {
+    background: #333;
+}
+
+/* About & Contact */
+.about, .contact {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.telegram-button {
+    display: inline-flex;
+    align-items: center;
+    background-color: #0088cc;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.telegram-button img {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+.select_file {
+    width: 50%;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.select_file button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    background: #ff4d00;
+    color: white;
+    cursor: pointer;
+}
+
+.table_style {
+    width: 60%;
+    margin: 0 auto; /* центрирует блок по горизонтали */
+    text-align: center;
+}
+
+.title {
+    font-size: 32px;
+    width: 60%;
+    margin: 0 auto;
+    padding-bottom: 10px;
+    text-decoration: underline;
+    text-shadow: #0e0e0e 2px 1px 1px;
+}
+
+.table_style {
+    width: 60%;
+    margin: 0 auto; /* центрирует блок по горизонтали */
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.table_style img {
+    width: 80%;
+}
+
+.to_top {
+    width: 60%;
+    margin: 0 auto; /* центрирует блок по горизонтали */
+    text-align: right;
+}
